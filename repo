@@ -1,0 +1,22 @@
+my-website/
+  app/
+    globals.css
+    layout.tsx
+    page.tsx
+  components/
+    ui/
+      accordion.tsx
+      button.tsx
+      card.tsx
+      input.tsx
+      textarea.tsx
+  lib/
+    utils.ts
+  public/
+    (optional — images go here later)
+  .gitignore
+  next.config.js
+  package.json
+  postcss.config.js
+  tailwind.config.js
+  tsconfig.json
